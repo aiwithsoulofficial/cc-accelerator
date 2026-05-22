@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clinic Catalyst Accelerator - 2-Day Intensive Workshop | Melbourne July 2026</title>
+  <meta name="description" content="Build your clinic's complete growth system in 2 days. Live in Melbourne CBD, July 7-9 2026. 10 spots only. Ads, leads, systems - everything built and running before you leave." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800;900&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
+  <style>
+    /* ─── RESET ─────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Open Sans', sans-serif;
+      font-weight: 300;
+      background: #0A2A28;
+      color: #E8E8E4;
+      overflow-x: hidden;
+    }
+
+    /* ─── TOKENS ────────────────────────────────────────────── */
+    :root {
+      --dark:      #0A2A28;
+      --dark-mid:  #0D312E;
+      --dark-light:#112E2B;
+      --teal:      #00D4BC;
+      --teal-mid:  #00B4A0;
+      --gold:      #D4A854;
+      --red:       #E84040;
+      --cream:     #F5F0E8;
+      --text-light:#E8E8E4;
+      --text-muted:#8FA8A5;
+
+      --gold-foil: linear-gradient(135deg, #B8943E 0%, #E8C87A 25%, #D4A854 50%, #F0D88E 75%, #C4984A 100%);
+    }
+
+    /* ─── TYPOGRAPHY ────────────────────────────────────────── */
+    h1, h2, h3, h4 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      line-height: 1.1;
+    }
+    h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); }
+    h3 { font-size: clamp(1.1rem, 2.5vw, 1.5rem); font-weight: 800; }
+    p  { line-height: 1.75; }
+
+    /* ─── DOT GRID ──────────────────────────────────────────── */
+    .dot-grid {
+      background-image: radial-gradient(circle, rgba(0,212,188,0.18) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+
+    /* ─── GOLD FOIL TEXT ────────────────────────────────────── */
+    .gold-foil {
+      background: var(--gold-foil);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      background-size: 300% 300%;
+      animation: shimmer 4s ease-in-out infinite;
+    }
+    @keyframes shimmer {
+      0%   { background-position: 0% 50%; }
+      50%  { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* ─── TEAL GLOW ─────────────────────────────────────────── */
+    .teal-glow-tl::before {
+      content: '';
+      position: absolute;
+      top: -120px;
+      left: -120px;
+      width: 520px;
+      height: 520px;
+      background: radial-gradient(circle, rgba(0,212,188,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .teal-glow-br::after {
+      content: '';
+      position: absolute;
+      bottom: -120px;
+      right: -120px;
+      width: 520px;
+      height: 520px;
+      background: radial-gradient(circle, rgba(0,212,188,0.1) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    /* ─── BADGE ─────────────────────────────────────────────── */
+    .cc-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid var(--teal);
+      padding: 6px 16px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 0.7rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--teal);
+    }
+    .cc-badge-dot {
+      width: 6px;
+      height: 6px;
+      background: var(--teal);
+      display: inline-block;
+      animation: pulse-dot 2s ease-in-out infinite;
+    }
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; }
+      50%       { opacity: 0.3; }
+    }
+
+    /* ─── BUTTONS ────────────────────────────────────────────── */
+    .btn-primary {
+      display: inline-block;
+      background: var(--gold-foil);
+      background-size: 300% 300%;
+      animation: shimmer 4s ease-in-out infinite;
+      color: #0A2A28;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 0.85rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 18px 44px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      position: relative;
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 40px rgba(212,168,84,0.45);
+    }
+    .btn-primary:active { transform: translateY(0); }
+
+    .btn-outline {
+      display: inline-block;
+      border: 2px solid var(--gold);
+      color: var(--gold);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 0.85rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 16px 42px;
+      transition: background 0.2s, color 0.2s, transform 0.2s;
+    }
+    .btn-outline:hover {
+      background: var(--gold);
+      color: #0A2A28;
+      transform: translateY(-2px);
+    }
+
+    /* ─── SCARCITY BAR ───────────────────────────────────────── */
+    .scarcity-bar {
+      background: var(--red);
+      padding: 10px 20px;
+      text-align: center;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 0.75rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    /* ─── SECTION UTILITY ────────────────────────────────────── */
+    .section { padding: 96px 20px; position: relative; overflow: hidden; }
+    .container { max-width: 1060px; margin: 0 auto; }
+    .section-label {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.68rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    /* ─── DIVIDER ────────────────────────────────────────────── */
+    .teal-divider {
+      width: 60px;
+      height: 3px;
+      background: var(--teal);
+      margin: 28px 0;
+    }
+    .gold-divider {
+      width: 60px;
+      height: 3px;
+      background: var(--gold-foil);
+      background: linear-gradient(90deg, #B8943E, #E8C87A, #D4A854);
+      margin: 28px 0;
+    }
+
+    /* ════════════════════════════════════════════════════════════
+       1. HERO
+    ════════════════════════════════════════════════════════════ */
+    #hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: var(--dark);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(circle, rgba(0,212,188,0.15) 1px, transparent 1px);
+      background-size: 28px 28px;
+      pointer-events: none;
+    }
+    .hero-glow-tl {
+      position: absolute;
+      top: -180px;
+      left: -180px;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(0,212,188,0.14) 0%, transparent 68%);
+      pointer-events: none;
+    }
+    .hero-glow-br {
+      position: absolute;
+      bottom: -200px;
+      right: -200px;
+      width: 700px;
+      height: 700px;
+      background: radial-gradient(circle, rgba(0,212,188,0.09) 0%, transparent 68%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 80px 20px 60px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-headline {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: clamp(2.4rem, 7vw, 5.2rem);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      line-height: 1.02;
+      max-width: 900px;
+      margin: 28px 0 28px;
+    }
+
+    .hero-sub {
+      font-family: 'Open Sans', sans-serif;
+      font-weight: 300;
+      font-size: clamp(1rem, 2.2vw, 1.25rem);
+      color: rgba(232,232,228,0.78);
+      max-width: 680px;
+      line-height: 1.7;
+      margin-bottom: 40px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 32px;
+      margin-bottom: 44px;
+    }
+    .hero-meta-item {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 0.75rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--teal);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .hero-meta-item::before {
+      content: '';
+      display: block;
+      width: 4px;
+      height: 4px;
+      background: var(--teal);
+    }
+
+    .hero-price {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .hero-scarcity {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: rgba(232,232,228,0.5);
+      margin-top: 20px;
+    }
+    .hero-scarcity span { color: var(--red); }
+
+    /* ════════════════════════════════════════════════════════════
+       2. PROBLEM
+    ════════════════════════════════════════════════════════════ */
+    #problem {
+      background: var(--dark-mid);
+    }
+
+    .problem-lead {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-size: clamp(1.15rem, 2.8vw, 1.55rem);
+      line-height: 1.55;
+      max-width: 780px;
+      margin-bottom: 56px;
+      color: rgba(232,232,228,0.85);
+    }
+    .problem-lead em {
+      font-style: italic;
+      color: var(--text-light);
+    }
+
+    .pain-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2px;
+    }
+    .pain-item {
+      background: rgba(255,255,255,0.025);
+      border-left: 3px solid var(--red);
+      padding: 28px 28px 28px 24px;
+    }
+    .pain-item p {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      line-height: 1.4;
+      color: rgba(232,232,228,0.9);
+    }
+
+    /* ════════════════════════════════════════════════════════════
+       3. DELIVERABLES
+    ════════════════════════════════════════════════════════════ */
+    #deliverables {
+      background: var(--cream);
+      color: #0A2A28;
+    }
+    #deliverables .section-label { color: var(--teal-mid); }
+    #deliverables .teal-divider { background: var(--teal-mid); }
+
+    .deliverables-lead {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: clamp(1rem, 2.2vw, 1.3rem);
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #0A2A28;
+      margin-bottom: 52px;
+    }
+
+    .deliverables-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 2px;
+    }
+    .deliverable-card {
+      background: #fff;
+      padding: 32px 28px;
+      border-top: 3px solid var(--teal-mid);
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+    .deliverable-num {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 2.4rem;
+      line-height: 1;
+      color: var(--teal-mid);
+      flex-shrink: 0;
+      min-width: 44px;
+    }
+    .deliverable-card h3 {
+      font-size: 0.9rem;
+      letter-spacing: 0.06em;
+      color: #0A2A28;
+      margin-bottom: 8px;
+    }
+    .deliverable-card p {
+      font-size: 0.88rem;
+      color: #3a5250;
+      line-height: 1.6;
+    }
+
+    /* ════════════════════════════════════════════════════════════
+       4. WHO IT'S FOR
+    ════════════════════════════════════════════════════════════ */
+    #who {
+      background: var(--dark);
+    }
+
+    .who-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+    @media (max-width: 720px) {
+      .who-grid { grid-template-columns: 1fr; gap: 40px; }
+    }
+
+    .who-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 8px;
+    }
+    .who-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      font-size: 1rem;
+      color: rgba(232,232,228,0.85);
+      line-height: 1.6;
+    }
+    .who-list li::before {
+      content: '';
+      display: block;
+      width: 18px;
+      height: 18px;
+      min-width: 18px;
+      background: var(--teal);
+      clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+      margin-top: 3px;
+    }
+
+    .who-not {
+      border: 1px solid rgba(232,68,64,0.3);
+      padding: 32px;
+      background: rgba(232,68,64,0.04);
+    }
+    .who-not h3 {
+      font-size: 0.85rem;
+      letter-spacing: 0.12em;
+      color: var(--red);
+      margin-bottom: 20px;
+    }
+    .who-not-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .who-not-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.9rem;
+      color: rgba(232,232,228,0.6);
+      line-height: 1.5;
+    }
+    .who-not-list li::before {
+      content: '—';
+      color: var(--red);
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* ════════════════════════════════════════════════════════════
+       5. HOSTS
+    ════════════════════════════════════════════════════════════ */
+    #hosts {
+      background: var(--cream);
+      color: #0A2A28;
+    }
+    #hosts .section-label { color: var(--teal-mid); }
+
+    .hosts-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      margin: 48px 0;
+    }
+    @media (max-width: 680px) {
+      .hosts-grid { grid-template-columns: 1fr; }
+    }
+
+    .host-card {
+      background: #fff;
+      padding: 44px 36px;
+      border-top: 4px solid var(--teal-mid);
+    }
+    .host-card:last-child { border-top-color: var(--gold); }
+
+    .host-name {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: clamp(1.4rem, 3vw, 1.9rem);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      line-height: 1.1;
+      color: #0A2A28;
+      margin-bottom: 6px;
+    }
+    .host-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--teal-mid);
+      margin-bottom: 24px;
+    }
+    .host-card:last-child .host-title { color: var(--gold); }
+    .host-bio {
+      font-size: 0.98rem;
+      color: #2a4240;
+      line-height: 1.75;
+    }
+
+    .hosts-closer {
+      background: var(--teal-mid);
+      padding: 28px 36px;
+      color: #0A2A28;
+    }
+    .hosts-closer p {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.04em;
+      line-height: 1.55;
+      font-style: italic;
+    }
+
+    /* ════════════════════════════════════════════════════════════
+       6. INVESTMENT
+    ════════════════════════════════════════════════════════════ */
+    #investment {
+      background: var(--dark-light);
+    }
+
+    .investment-price {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: clamp(3rem, 8vw, 6rem);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      line-height: 1;
+      margin: 16px 0 8px;
+    }
+    .investment-gst {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.8rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+    }
+
+    .investment-compare {
+      font-family: 'Open Sans', sans-serif;
+      font-size: 1rem;
+      color: rgba(232,232,228,0.7);
+      max-width: 620px;
+      margin-bottom: 56px;
+      line-height: 1.7;
+    }
+    .investment-compare strong {
+      color: var(--text-light);
+      font-weight: 600;
+    }
+
+    .includes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2px;
+      margin-bottom: 48px;
+    }
+    .include-item {
+      background: rgba(255,255,255,0.04);
+      border-left: 3px solid var(--gold);
+      padding: 24px 24px 24px 20px;
+    }
+    .include-item h4 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+    .include-item p {
+      font-size: 0.88rem;
+      color: rgba(232,232,228,0.7);
+      line-height: 1.55;
+    }
+
+    .ownership-note {
+      border: 1px solid rgba(0,212,188,0.3);
+      padding: 24px 28px;
+      max-width: 680px;
+      margin-bottom: 48px;
+    }
+    .ownership-note p {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 0.88rem;
+      letter-spacing: 0.04em;
+      color: var(--teal);
+      line-height: 1.6;
+    }
+
+    /* ════════════════════════════════════════════════════════════
+       7. FAQ
+    ════════════════════════════════════════════════════════════ */
+    #faq {
+      background: var(--cream);
+      color: #0A2A28;
+    }
+    #faq .section-label { color: var(--teal-mid); }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      margin-top: 44px;
+    }
+    .faq-item {
+      background: #fff;
+      border-left: 4px solid var(--teal-mid);
+    }
+    .faq-q {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 24px 28px;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .faq-q span {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 0.9rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #0A2A28;
+      line-height: 1.4;
+    }
+    .faq-icon {
+      width: 22px;
+      height: 22px;
+      min-width: 22px;
+      border: 2px solid var(--teal-mid);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 1rem;
+      color: var(--teal-mid);
+      transition: transform 0.2s;
+      user-select: none;
+    }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+    .faq-a {
+      display: none;
+      padding: 0 28px 24px;
+      font-size: 0.95rem;
+      color: #2a4240;
+      line-height: 1.75;
+    }
+    .faq-item.open .faq-a { display: block; }
+
+    /* ════════════════════════════════════════════════════════════
+       8. FINAL CTA
+    ════════════════════════════════════════════════════════════ */
+    #final-cta {
+      background: var(--dark);
+      text-align: center;
+      padding: 120px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    .final-cta-glow-tl {
+      position: absolute;
+      top: -200px;
+      left: -200px;
+      width: 700px;
+      height: 700px;
+      background: radial-gradient(circle, rgba(0,212,188,0.1) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .final-cta-glow-br {
+      position: absolute;
+      bottom: -200px;
+      right: -200px;
+      width: 700px;
+      height: 700px;
+      background: radial-gradient(circle, rgba(212,168,84,0.08) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .final-dot-grid {
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(circle, rgba(0,212,188,0.13) 1px, transparent 1px);
+      background-size: 28px 28px;
+      pointer-events: none;
+    }
+    .final-cta-inner { position: relative; z-index: 2; }
+
+    .final-headline {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: clamp(2rem, 6vw, 4.4rem);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      line-height: 1.05;
+      margin-bottom: 28px;
+    }
+
+    .final-date {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.8rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 48px;
+    }
+
+    .final-contact {
+      margin-top: 32px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+    .final-contact a {
+      color: var(--teal);
+      text-decoration: none;
+    }
+    .final-contact a:hover { text-decoration: underline; }
+
+    /* ════════════════════════════════════════════════════════════
+       9. FOOTER
+    ════════════════════════════════════════════════════════════ */
+    footer {
+      background: #060f0e;
+      padding: 36px 20px;
+      border-top: 1px solid rgba(0,212,188,0.15);
+    }
+    .footer-inner {
+      max-width: 1060px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+    .footer-brand {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 0.85rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+    .footer-brand span { color: var(--teal); }
+    .footer-hosts {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      letter-spacing: 0.06em;
+    }
+    .footer-legal {
+      font-size: 0.75rem;
+      color: rgba(143,168,165,0.5);
+    }
+    .footer-sep {
+      color: rgba(0,212,188,0.3);
+      margin: 0 8px;
+    }
+
+    /* ─── STICKY MOBILE CTA ─────────────────────────────────── */
+    .sticky-cta {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: var(--dark);
+      border-top: 1px solid var(--gold);
+      padding: 12px 16px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .sticky-cta-text {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(232,232,228,0.7);
+    }
+    .sticky-cta-text strong {
+      display: block;
+      color: var(--text-light);
+      font-size: 0.85rem;
+    }
+    .sticky-cta .btn-primary {
+      padding: 13px 22px;
+      font-size: 0.72rem;
+      white-space: nowrap;
+    }
+    @media (max-width: 680px) {
+      .sticky-cta { display: flex; }
+      #hero { padding-bottom: 80px; }
+    }
+
+    /* ─── MOBILE OVERRIDES ──────────────────────────────────── */
+    @media (max-width: 480px) {
+      .section { padding: 72px 16px; }
+      .hero-inner { padding: 72px 16px 56px; }
+      .pain-grid { grid-template-columns: 1fr; }
+      .deliverables-grid { grid-template-columns: 1fr; }
+      .includes-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- SCARCITY BAR -->
+  <div class="scarcity-bar" role="banner">
+    Only 10 seats available - July 7-9 2026 - Melbourne CBD
+  </div>
+
+  <!-- ══ 1. HERO ══════════════════════════════════════════════ -->
+  <section id="hero" aria-label="Workshop introduction">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="hero-glow-tl" aria-hidden="true"></div>
+    <div class="hero-glow-br" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <div class="cc-badge" aria-label="Clinic Catalyst Accelerator">
+        <span class="cc-badge-dot" aria-hidden="true"></span>
+        Clinic Catalyst Accelerator
+        <span class="cc-badge-dot" aria-hidden="true"></span>
+      </div>
+
+      <h1 class="hero-headline">
+        Build Your Clinic's<br />
+        <span class="gold-foil">Growth System</span><br />
+        In 2 Days
+      </h1>
+
+      <p class="hero-sub">
+        Walk in with a struggling marketing strategy. Walk out with ads running, leads flowing, and a system that works while you treat clients.
+      </p>
+
+      <div class="hero-meta" role="list" aria-label="Event details">
+        <div class="hero-meta-item" role="listitem">July 7-9, 2026</div>
+        <div class="hero-meta-item" role="listitem">Melbourne CBD</div>
+        <div class="hero-meta-item" role="listitem">10 Spots Only</div>
+        <div class="hero-meta-item" role="listitem">Hands-On Intensive</div>
+      </div>
+
+      <p class="investment-price gold-foil" style="font-size: clamp(2.4rem,6vw,4rem); margin-bottom: 8px;">$2,500</p>
+      <p style="font-family:'Montserrat',sans-serif; font-weight:700; font-size:0.75rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--text-muted); margin-bottom:36px;">+ GST per person</p>
+
+      <a href="https://api.leadconnectorhq.com/widget/bookings/cc-accelerator" class="btn-primary" target="_blank" rel="noopener" aria-label="Secure your spot at the Clinic Catalyst Accelerator workshop">
+        Secure Your Spot
+      </a>
+
+      <p class="hero-scarcity">
+        <span>10 spots only</span> - intimate, hands-on, no spectators
+      </p>
+    </div>
+  </section>
+
+  <!-- ══ 2. PROBLEM ═══════════════════════════════════════════ -->
+  <section id="problem" class="section dot-grid" aria-labelledby="problem-heading">
+    <div class="container">
+      <span class="section-label">The Reality</span>
+      <p class="problem-lead">
+        <em>You didn't become a clinic owner to spend your nights on Canva and your weekends chasing leads.</em>
+      </p>
+      <p style="font-size:1rem; color:rgba(232,232,228,0.65); margin-bottom:48px; max-width:620px; line-height:1.7;">
+        Yet here you are - doing it all yourself, wondering why nothing seems to stick.
+      </p>
+      <div class="pain-grid" role="list" aria-label="Common clinic marketing problems">
+        <div class="pain-item" role="listitem">
+          <p>You're posting content nobody sees</p>
+        </div>
+        <div class="pain-item" role="listitem">
+          <p>Leads come in but nobody calls them back fast enough</p>
+        </div>
+        <div class="pain-item" role="listitem">
+          <p>You've paid agencies that couldn't tell you what worked</p>
+        </div>
+        <div class="pain-item" role="listitem">
+          <p>Your website looks fine but doesn't book anyone</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 3. DELIVERABLES ══════════════════════════════════════ -->
+  <section id="deliverables" class="section" aria-labelledby="deliverables-heading">
+    <div class="container">
+      <span class="section-label">What You'll Build</span>
+      <h2 id="deliverables-heading" style="color:#0A2A28;">In 2 days, you walk out with everything running.</h2>
+      <div class="teal-divider" style="background:var(--teal-mid);"></div>
+      <p class="deliverables-lead">Not notes. Not homework. Built, launched, and live.</p>
+
+      <div class="deliverables-grid" role="list" aria-label="Workshop deliverables">
+
+        <article class="deliverable-card" role="listitem">
+          <div class="deliverable-num" aria-hidden="true">01</div>
+          <div>
+            <h3>Ad Campaigns Live</h3>
+            <p>Facebook and Instagram campaigns built and running on your ad account before you leave the room.</p>
+          </div>
+        </article>
+
+        <article class="deliverable-card" role="listitem">
+          <div class="deliverable-num" aria-hidden="true">02</div>
+          <div>
+            <h3>Lead Follow-Up System</h3>
+            <p>Automated responses and follow-up sequences so no lead goes cold while you're in treatment.</p>
+          </div>
+        </article>
+
+        <article class="deliverable-card" role="listitem">
+          <div class="deliverable-num" aria-hidden="true">03</div>
+          <div>
+            <h3>Skin Concern Quiz</h3>
+            <p>Capturing and qualifying leads 24/7 - even while you sleep, travel, or have a full treatment schedule.</p>
+          </div>
+        </article>
+
+        <article class="deliverable-card" role="listitem">
+          <div class="deliverable-num" aria-hidden="true">04</div>
+          <div>
+            <h3>30-Day Content Strategy</h3>
+            <p>A full month of content mapped out with scripts, hooks, and posting schedule ready to execute.</p>
+          </div>
+        </article>
+
+        <article class="deliverable-card" role="listitem">
+          <div class="deliverable-num" aria-hidden="true">05</div>
+          <div>
+            <h3>Booking System Optimised</h3>
+            <p>Your existing booking tool tuned to convert - fewer drop-offs, more confirmed appointments.</p>
+          </div>
+        </article>
+
+        <article class="deliverable-card" role="listitem">
+          <div class="deliverable-num" aria-hidden="true">06</div>
+          <div>
+            <h3>Monthly Reporting Dashboard</h3>
+            <p>A clear view of what's working so you stop guessing and start making decisions from data.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 4. WHO IT'S FOR ══════════════════════════════════════ -->
+  <section id="who" class="section dot-grid" aria-labelledby="who-heading">
+    <div class="container">
+      <span class="section-label">Is This For You?</span>
+      <h2 id="who-heading">This is for clinic owners who...</h2>
+      <div class="teal-divider"></div>
+
+      <div class="who-grid">
+        <div>
+          <ul class="who-list" aria-label="Who this workshop is for">
+            <li>Run 1-3 treatment rooms</li>
+            <li>Spend less than $500/month on ads - or nothing at all</li>
+            <li>Do their own socials and marketing</li>
+            <li>Want systems, not another agency retainer</li>
+            <li>Are ready to invest 2 days to get 12 months ahead</li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="who-not" role="complementary" aria-label="Who this workshop is not for">
+            <h3>Not the right fit if you...</h3>
+            <ul class="who-not-list">
+              <li>Already have a full marketing team managing everything</li>
+              <li>Want to learn theory and implement later</li>
+              <li>Can't commit to 2 full days of focused work</li>
+              <li>Are not the decision-maker in your business</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 5. HOSTS ════════════════════════════════════════════ -->
+  <section id="hosts" class="section" aria-labelledby="hosts-heading">
+    <div class="container">
+      <span class="section-label">Your Hosts</span>
+      <h2 id="hosts-heading" style="color:#0A2A28;">Two perspectives. One complete system.</h2>
+      <div class="teal-divider" style="background:var(--teal-mid);"></div>
+
+      <div class="hosts-grid">
+        <article class="host-card">
+          <p class="host-name">Kelly<br />Wotherspoon</p>
+          <p class="host-title">AI Systems Architect</p>
+          <p class="host-bio">
+            Built 50+ automated business systems for service businesses across Australia. Kelly turns your marketing into a machine that runs while you treat clients - without a developer, a tech team, or a system that falls apart the moment you look away.
+          </p>
+        </article>
+        <article class="host-card">
+          <p class="host-name" style="background:var(--gold-foil); background-size:300% 300%; animation: shimmer 4s ease-in-out infinite; -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;">Alicia<br />Hagen</p>
+          <p class="host-title">Clinic Marketing Specialist</p>
+          <p class="host-bio">
+            15 years in clinic marketing. Managed millions in ad spend across aesthetics, skin, and wellness businesses. Alicia knows exactly what converts in this industry - and exactly what clinics waste money on every month.
+          </p>
+        </article>
+      </div>
+
+      <div class="hosts-closer">
+        <p>"Between us, we've seen every mistake a clinic can make - and built the fix for each one."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 6. INVESTMENT ════════════════════════════════════════ -->
+  <section id="investment" class="section dot-grid" aria-labelledby="investment-heading">
+    <div class="container">
+      <span class="section-label">The Investment</span>
+      <h2 id="investment-heading" class="gold-foil" style="display:inline-block;">$2,500 + GST</h2>
+      <div class="gold-divider"></div>
+
+      <p class="investment-compare">
+        That's less than one month of a <strong>mediocre agency retainer</strong> - except you leave with everything built, launched, and running on your own accounts. No monthly invoice. No wondering what they actually did this month.
+      </p>
+
+      <div class="includes-grid" role="list" aria-label="What's included">
+        <div class="include-item" role="listitem">
+          <h4>2 Full Days - Hands-On</h4>
+          <p>Not lectures. Not slides. We build while you're in the room.</p>
+        </div>
+        <div class="include-item" role="listitem">
+          <h4>All Ad Campaigns Built</h4>
+          <p>Facebook and Instagram campaigns launched before you leave.</p>
+        </div>
+        <div class="include-item" role="listitem">
+          <h4>Everything on Your Accounts</h4>
+          <p>All systems configured in your logins. You own it outright.</p>
+        </div>
+        <div class="include-item" role="listitem">
+          <h4>30-Day Content Plan</h4>
+          <p>Scripts, hooks, and schedule ready to hand to a VA or use yourself.</p>
+        </div>
+        <div class="include-item" role="listitem">
+          <h4>Post-Workshop Support Call</h4>
+          <p>A 1:1 check-in 2 weeks after to review, tweak, and optimise.</p>
+        </div>
+        <div class="include-item" role="listitem">
+          <h4>Second Ticket Available</h4>
+          <p>Bring your clinic manager at $1,500 + GST.</p>
+        </div>
+      </div>
+
+      <div class="ownership-note" role="note">
+        <p>You own everything we build. Nothing locked behind our login. Nothing that stops working when you stop paying us.</p>
+      </div>
+
+      <a href="https://api.leadconnectorhq.com/widget/bookings/cc-accelerator" class="btn-primary" target="_blank" rel="noopener" aria-label="Secure your spot at the Clinic Catalyst Accelerator">
+        Secure Your Spot
+      </a>
+    </div>
+  </section>
+
+  <!-- ══ 7. FAQ ═══════════════════════════════════════════════ -->
+  <section id="faq" class="section" aria-labelledby="faq-heading">
+    <div class="container">
+      <span class="section-label">Questions</span>
+      <h2 id="faq-heading" style="color:#0A2A28;">Frequently Asked</h2>
+      <div class="teal-divider" style="background:var(--teal-mid);"></div>
+
+      <div class="faq-list" role="list" aria-label="Frequently asked questions">
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq1">
+            <span>Do I need to be tech-savvy?</span>
+            <div class="faq-icon" aria-hidden="true">+</div>
+          </button>
+          <div class="faq-a" id="faq1" role="region">
+            No. We build it with you, not lecture about it. If you can use a smartphone and log in to an account, you have everything you need. Our job is to sit alongside you and get it done.
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq2">
+            <span>What do I need to bring?</span>
+            <div class="faq-icon" aria-hidden="true">+</div>
+          </button>
+          <div class="faq-a" id="faq2" role="region">
+            Bring your laptop, your booking system login details, your social media ad account access, and 2 full days of focus. We handle everything else.
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq3">
+            <span>How many people will be there?</span>
+            <div class="faq-icon" aria-hidden="true">+</div>
+          </button>
+          <div class="faq-a" id="faq3" role="region">
+            Maximum 10 clinic owners. This is hands-on, not a conference. Every person in the room gets personal time with both hosts across the 2 days. That's why we keep it small.
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq4">
+            <span>What if I already have an agency?</span>
+            <div class="faq-icon" aria-hidden="true">+</div>
+          </button>
+          <div class="faq-a" id="faq4" role="region">
+            Even better. You'll understand exactly what they should be doing - and whether they're actually doing it. Many of our attendees leave with the tools to hold their agency accountable or bring everything in-house.
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq5">
+            <span>Can I bring my clinic manager?</span>
+            <div class="faq-icon" aria-hidden="true">+</div>
+          </button>
+          <div class="faq-a" id="faq5" role="region">
+            Yes. A second ticket is available at $1,500 + GST when purchased with your own ticket. Having your manager there means the systems get implemented and maintained even when you're flat out treating clients.
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq6">
+            <span>What if I can only attend one day?</span>
+            <div class="faq-icon" aria-hidden="true">+</div>
+          </button>
+          <div class="faq-a" id="faq6" role="region">
+            This workshop is a 2-day build - the days connect. We don't offer single-day access. If the dates don't work for you now, get in touch and we'll let you know when the next intake opens.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 8. FINAL CTA ════════════════════════════════════════ -->
+  <section id="final-cta" aria-labelledby="final-cta-heading">
+    <div class="final-dot-grid" aria-hidden="true"></div>
+    <div class="final-cta-glow-tl" aria-hidden="true"></div>
+    <div class="final-cta-glow-br" aria-hidden="true"></div>
+
+    <div class="final-cta-inner container" style="text-align:center;">
+      <span class="section-label" style="display:block; text-align:center;">July 7-9, 2026 - Melbourne CBD</span>
+
+      <h2 id="final-cta-heading" class="final-headline">
+        <span class="gold-foil">10 Spots.</span><br />
+        2 Days.<br />
+        Everything Built.
+      </h2>
+
+      <p class="final-date">July 7-9, 2026 - Melbourne CBD - $2,500 + GST per person</p>
+
+      <a href="https://api.leadconnectorhq.com/widget/bookings/cc-accelerator" class="btn-primary" target="_blank" rel="noopener" aria-label="Secure your spot - $2,500 + GST">
+        Secure Your Spot - $2,500 + GST
+      </a>
+
+      <p class="final-contact">
+        Questions? Email <a href="mailto:kelly@aiwithsoul.com.au">kelly@aiwithsoul.com.au</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ══ 9. FOOTER ═══════════════════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-brand">Clinic <span>Catalyst</span> Accelerator</p>
+        <p class="footer-hosts" style="margin-top:6px;">Kelly Wotherspoon + Alicia Hagen</p>
+      </div>
+      <div>
+        <p class="footer-legal">
+          Melbourne CBD
+          <span class="footer-sep">|</span>
+          July 7-9, 2026
+          <span class="footer-sep">|</span>
+          10 seats maximum
+        </p>
+        <p class="footer-legal" style="margin-top:4px;">
+          &copy; 2026 Clinic Catalyst. All rights reserved.
+          <span class="footer-sep">|</span>
+          <a href="mailto:kelly@aiwithsoul.com.au" style="color:var(--text-muted); text-decoration:none;">kelly@aiwithsoul.com.au</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══ STICKY MOBILE CTA ════════════════════════════════════ -->
+  <div class="sticky-cta" role="complementary" aria-label="Book your spot">
+    <div class="sticky-cta-text">
+      <strong>10 Spots Only</strong>
+      July 7-9 - Melbourne
+    </div>
+    <a href="https://api.leadconnectorhq.com/widget/bookings/cc-accelerator" class="btn-primary" target="_blank" rel="noopener">
+      Book Now
+    </a>
+  </div>
+
+  <!-- ══ FAQ ACCORDION JS ══════════════════════════════════════ -->
+  <script>
+    document.querySelectorAll('.faq-q').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var item = btn.closest('.faq-item');
+        var isOpen = item.classList.contains('open');
+
+        // Close all
+        document.querySelectorAll('.faq-item').forEach(function(el) {
+          el.classList.remove('open');
+          el.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+        });
+
+        // Toggle clicked
+        if (!isOpen) {
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
